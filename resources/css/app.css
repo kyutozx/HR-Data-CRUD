@@ -1,0 +1,77 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+    body {
+        @apply bg-slate-100 text-slate-800 antialiased;
+    }
+}
+
+@layer components {
+    .panel {
+        @apply rounded-xl border border-slate-200 bg-white shadow-sm;
+    }
+
+    .panel-header {
+        @apply border-b border-slate-200 px-6 py-4;
+    }
+
+    .panel-body {
+        @apply p-6;
+    }
+
+    .btn {
+        @apply inline-flex items-center justify-center rounded-lg px-4 py-2 text-sm font-medium transition focus:outline-none focus:ring-2 focus:ring-offset-2;
+    }
+
+    .btn-primary {
+        @apply btn bg-blue-600 text-white hover:bg-blue-700 focus:ring-blue-500;
+    }
+
+    .btn-secondary {
+        @apply btn border border-slate-300 bg-white text-slate-700 hover:bg-slate-50 focus:ring-slate-400;
+    }
+
+    .btn-danger {
+        @apply btn bg-red-600 text-white hover:bg-red-700 focus:ring-red-500;
+    }
+
+    .btn-muted {
+        @apply btn bg-slate-200 text-slate-700 hover:bg-slate-300 focus:ring-slate-400;
+    }
+
+    .form-input,
+    .form-select,
+    .form-file {
+        @apply block w-full rounded-lg border border-slate-300 px-3 py-2 text-sm text-slate-700 shadow-sm focus:border-blue-500 focus:outline-none focus:ring-2 focus:ring-blue-100;
+    }
+
+    .form-label {
+        @apply mb-2 block text-sm font-medium text-slate-700;
+    }
+
+    .form-error {
+        @apply mt-1 text-sm text-red-600;
+    }
+
+    .table-wrap {
+        @apply overflow-x-auto;
+    }
+
+    .table-default {
+        @apply min-w-full divide-y divide-slate-200 text-sm;
+    }
+
+    .table-default thead {
+        @apply bg-slate-50 text-left text-slate-600;
+    }
+
+    .table-default th {
+        @apply px-4 py-3 font-semibold;
+    }
+
+    .table-default td {
+        @apply px-4 py-3 align-top text-slate-700;
+    }
+}
